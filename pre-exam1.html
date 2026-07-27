@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trắc Nghiệm Dịch Tài Nguyên - Môi Trường</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --correct-bg: #d4edda;
+            --correct-color: #155724;
+            --correct-border: #c3e6cb;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-color: #333333;
+            --explanation-bg: #e9ecef;
+            --explanation-border: #007bff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px 10px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: var(--secondary-color);
+            margin-top: 40px;
+            border-left: 5px solid var(--secondary-color);
+            padding-left: 10px;
+        }
+
+        .question-card {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+        }
+
+        .question-title {
+            font-size: 1.1em;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        .options {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .options li {
+            padding: 10px 15px;
+            margin-bottom: 8px;
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+            transition: background-color 0.2s;
+        }
+
+        .options li.correct {
+            background-color: var(--correct-bg);
+            color: var(--correct-color);
+            border-color: var(--correct-border);
+            font-weight: bold;
+        }
+
+        .explanation {
+            margin-top: 15px;
+            padding: 15px;
+            background-color: var(--explanation-bg);
+            border-left: 4px solid var(--explanation-border);
+            border-radius: 0 5px 5px 0;
+            font-size: 0.95em;
+            color: #555;
+        }
+
+        .explanation strong {
+            color: var(--primary-color);
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>TỔNG HỢP CÂU HỎI TRẮC NGHIỆM - Phần 1<br><small>Môn: Dịch Tài nguyên - Môi trường</small></h1>
+
+    <h2>Phần 1: Thủ thuật dịch thuật (Translation Procedures)</h2>
+
+    <div class="question-card">
+        <div class="question-title">Câu 1: "Greenhouse effect → hiệu ứng nhà kính." Which procedure does this belong to?</div>
+        <ul class="options">
+            <li>a. Modulation</li>
+            <li class="correct">✓ b. Calque</li>
+            <li>c. Literal Translation</li>
+            <li>d. Borrowing</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> "Calque" (Dịch sao phỏng/dịch vay mượn cấu trúc) là thủ thuật dịch từng thành phần của một cụm từ gốc sang ngôn ngữ đích để tạo ra một thuật ngữ mới nhưng vẫn giữ nguyên cấu trúc ngữ nghĩa ("green" -> "nhà xanh/kính", "house" -> "nhà", "effect" -> "hiệu ứng").
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 2: "Clean energy → năng lượng sạch." Which translation procedure is applied?</div>
+        <ul class="options">
+            <li class="correct">✓ a. Literal Translation</li>
+            <li>b. Modulation</li>
+            <li>c. Borrowing</li>
+            <li>d. Calque</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> "Literal Translation" (Dịch sát nghĩa/Dịch nguyên văn) là việc dịch trực tiếp từng từ một nhưng vẫn tuân thủ đúng trật tự ngữ pháp của ngôn ngữ đích (tính từ "sạch" được đặt sau danh từ "năng lượng" theo đúng ngữ pháp tiếng Việt).
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 3: "Ecosystem → hệ sinh thái." Which translation procedure is applied?</div>
+        <ul class="options">
+            <li>a. Modulation</li>
+            <li>b. Adaptation</li>
+            <li>c. Borrowing</li>
+            <li class="correct">✓ d. Literal Translation</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Tương tự câu 2, đây là dịch sát nghĩa trực tiếp từ các thành tố: "Eco-" liên quan đến sinh thái, và "system" là hệ thống.
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 4: "Global warming → sự nóng lên toàn cầu." Which translation procedure is used?</div>
+        <ul class="options">
+            <li>a. Transposition</li>
+            <li>b. Borrowing</li>
+            <li>c. Modulation</li>
+            <li class="correct">✓ d. Calque</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Đây là thủ thuật "Calque". Khái niệm tiếng Anh được dịch sao phỏng từng phần ("warming" -> sự nóng lên; "global" -> toàn cầu) để tạo thành một thuật ngữ tương đương được công nhận trong tiếng Việt.
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 5: "Green lifestyle → lối sống xanh." Which procedure does it use?</div>
+        <ul class="options">
+            <li>a. Transposition</li>
+            <li>b. Literal Translation</li>
+            <li class="correct">✓ c. Calque</li>
+            <li>d. Modulation</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> "Calque". Tiếng Việt mượn cách dùng ẩn dụ của từ "green" (màu xanh lá = thân thiện với môi trường) từ tiếng Anh và dịch sao phỏng cấu trúc này để tạo ra cụm "lối sống xanh".
+        </div>
+    </div>
+
+    <h2>Phần 2: Kiến thức môi trường (Environmental Science)</h2>
+
+    <div class="question-card">
+        <div class="question-title">Câu 6: What was one main objective of the Command Area Development (CAD) Programme?</div>
+        <ul class="options">
+            <li>a. To promote surface water use over groundwater</li>
+            <li>b. To increase the number of irrigation projects</li>
+            <li>c. To reduce mineral content in groundwater</li>
+            <li class="correct">✓ d. To optimize agricultural productivity in irrigated lands</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Mục tiêu chính của Chương trình CAD (Command Area Development) tại Ấn Độ là tối ưu hóa năng suất nông nghiệp ở các vùng đất được tưới tiêu, thông qua việc thu hẹp khoảng cách giữa tiềm năng tưới tiêu và thực tế sử dụng.
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 7: Approximately what percentage of Earth’s water is fresh and accessible for human use?</div>
+        <ul class="options">
+            <li class="correct">✓ a. 0.01%</li>
+            <li>b. 0.02%</li>
+            <li>c. 0.5%</li>
+            <li>d. 0.03%</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Mặc dù nước ngọt chiếm khoảng 2.5% - 3% tổng lượng nước trên Trái Đất, nhưng phần lớn chúng bị đóng băng ở hai cực hoặc nằm rất sâu dưới lòng đất. Lượng nước ngọt ở ao, hồ, sông, suối mà con người có thể dễ dàng tiếp cận và sử dụng chỉ chiếm một tỷ lệ cực kỳ nhỏ, khoảng 0.01% tổng lượng nước trên Trái Đất.
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 8: What is one key purpose of environmental education according to the text?</div>
+        <ul class="options">
+            <li class="correct">✓ a. To plan sustainable development</li>
+            <li>b. To emphasize urban development</li>
+            <li>c. To promote industrialization</li>
+            <li>d. To support tourism</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Mục đích cốt lõi của giáo dục môi trường là cung cấp kiến thức để con người biết cách hoạch định sự phát triển bền vững (sustainable development), cân bằng giữa nhu cầu phát triển và bảo vệ hệ sinh thái.
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 9: According to the text, what has development led to in India?</div>
+        <ul class="options">
+            <li>a. Conservation of resources</li>
+            <li>b. Sustainable development</li>
+            <li class="correct">✓ c. Urbanization and industrial growth</li>
+            <li>d. Reduction in population growth</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Tại các quốc gia đang phát triển như Ấn Độ, sự phát triển kinh tế chủ yếu dẫn đến quá trình đô thị hóa nhanh chóng và tăng trưởng công nghiệp (Urbanization and industrial growth).
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 10: What is the main role of the atmosphere according to the provided text?</div>
+        <ul class="options">
+            <li>a. Contains all living organisms</li>
+            <li>b. Supports photosynthesis</li>
+            <li>c. Filters only visible radiation</li>
+            <li class="correct">✓ d. Protects Earth from cosmic rays</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Khí quyển đóng vai trò như một lá chắn bảo vệ Trái Đất khỏi các tia bức xạ vũ trụ nguy hiểm (cosmic rays) và các mảnh vỡ thiên thạch, đồng thời tầng ozone giúp lọc tia cực tím.
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 11: What does the term "ecological succession" refer to?</div>
+        <ul class="options">
+            <li>a. The introduction of new species to a community</li>
+            <li>b. A sudden change in the climate of an area</li>
+            <li class="correct">✓ c. A sequence of changes in the species composition of a community</li>
+            <li>d. The extinction of a species in an ecosystem</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> "Diễn thế sinh thái" (ecological succession) là chuỗi quá trình thay đổi tuần tự và có thể dự đoán được về thành phần các loài trong một quần xã sinh vật theo thời gian (từ vùng đất trống cho đến khi thành một khu rừng trưởng thành).
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 12: How are long-term changes in ecological succession generally inferred?</div>
+        <ul class="options">
+            <li>a. Through the migration of species</li>
+            <li>b. By direct observation of the species</li>
+            <li>c. By measuring the temperature and rainfall over time</li>
+            <li class="correct">✓ d. By examining the spatial sequences of vegetation</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Vì quá trình diễn thế mất rất nhiều thời gian (hàng trăm năm), các nhà khoa học không thể quan sát trực tiếp từ đầu đến cuối. Thay vào đó, họ suy luận dựa trên việc kiểm tra chuỗi phân bố không gian của các thảm thực vật (spatial sequences of vegetation) ở các giai đoạn phát triển khác nhau trong cùng một khu vực.
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 13: What are the two primary types of energy described?</div>
+        <ul class="options">
+            <li>a. Light and sound energy</li>
+            <li class="correct">✓ b. Potential and kinetic energy</li>
+            <li>c. Electrical and magnetic energy</li>
+            <li>d. Thermal and chemical energy</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Trong vật lý và môi trường học, hai dạng năng lượng cơ bản nhất mà mọi loại năng lượng khác đều thuộc về là động năng (kinetic energy - năng lượng của sự chuyển động) và thế năng (potential energy - năng lượng tích lũy/lưu trữ).
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 14: What is a key characteristic of ecological succession?</div>
+        <ul class="options">
+            <li>a. It results in a decrease in species diversity over time</li>
+            <li>b. It only involves changes in physical factors, not biological ones</li>
+            <li>c. It tends to proceed randomly without any predictable pattern</li>
+            <li class="correct">✓ d. It is typically progressive or directional</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Diễn thế sinh thái không diễn ra ngẫu nhiên. Đặc điểm chính của nó là mang tính tiến triển và có định hướng rõ ràng (progressive or directional), đi từ các quần xã đơn giản đến các quần xã phức tạp và ổn định hơn.
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 15: Which of the following is considered a significant source of energy for ecosystems?</div>
+        <ul class="options">
+            <li>a. Ocean waves</li>
+            <li>b. Wind currents</li>
+            <li>c. Electrical currents</li>
+            <li class="correct">✓ d. Solar radiation</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Bức xạ mặt trời (Solar radiation) là nguồn năng lượng sơ cấp và quan trọng nhất đối với hầu hết mọi hệ sinh thái trên Trái Đất, vì nó cung cấp năng lượng cho thực vật quang hợp, khởi đầu chuỗi thức ăn.
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 16: What is a significant human-induced factor contributing to species extinction?</div>
+        <ul class="options">
+            <li>a. Glaciations</li>
+            <li class="correct">✓ b. Slash and burn agriculture</li>
+            <li>c. Volcanic eruptions</li>
+            <li>d. Drought</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Các hiện tượng đóng băng (Glaciations), núi lửa phun trào hay hạn hán đều là tự nhiên. "Slash and burn agriculture" (nông nghiệp phát nương làm rẫy) là hoạt động do con người gây ra (human-induced), dẫn đến phá hủy môi trường sống và làm tuyệt chủng loài.
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 17: In-situ conservation refers to:</div>
+        <ul class="options">
+            <li>a. Cultivating species in foreign ecosystems</li>
+            <li>b. Moving species to botanical gardens</li>
+            <li class="correct">✓ c. Protecting species in their natural habitats</li>
+            <li>d. Preserving species in laboratories</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Thuật ngữ "In-situ" nghĩa là "tại chỗ". Do đó, bảo tồn in-situ là việc bảo vệ các loài động, thực vật ngay tại môi trường sống tự nhiên (natural habitats) của chúng. (Các vườn bách thảo hay phòng thí nghiệm là bảo tồn ex-situ - ngoại vi).
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 18: How does oil pollution primarily affect marine life?</div>
+        <ul class="options">
+            <li>a. By causing land upheavals</li>
+            <li>b. By leading to habitat loss in forests</li>
+            <li>c. By increasing the availability of mineral resources</li>
+            <li class="correct">✓ d. By disrupting food sources</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Ô nhiễm dầu loang trên mặt biển sẽ cản trở ánh sáng mặt trời, làm chết các sinh vật phù du (thực vật quang hợp) - vốn là đáy của chuỗi thức ăn. Do đó, nó phá vỡ hoàn toàn các nguồn cung cấp thức ăn (disrupting food sources) của sinh vật biển.
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 19: What does the term "species diversity" refer to?</div>
+        <ul class="options">
+            <li class="correct">✓ a. The full range of species from microorganisms to large animals</li>
+            <li>b. Variations within the genetic material of species</li>
+            <li>c. The different habitats where species exist</li>
+            <li>d. None of the above</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Đa dạng loài (species diversity) chỉ toàn bộ số lượng và sự đa dạng của các loài sinh vật khác nhau trong một hệ sinh thái, từ các vi sinh vật nhỏ bé nhất cho đến các loài động vật lớn. (Đáp án b là đa dạng di truyền, đáp án c là đa dạng hệ sinh thái).
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 20: What is the main purpose of the U.S. Endangered Species Act of 1973?</div>
+        <ul class="options">
+            <li>a. To increase trade in endangered species</li>
+            <li class="correct">✓ b. To protect species in imminent danger of extinction</li>
+            <li>c. To establish recreational facilities for wildlife</li>
+            <li>d. To prevent pollution in wildlife habitats</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Đạo luật các loài có nguy cơ tuyệt chủng của Hoa Kỳ (U.S. Endangered Species Act) được ban hành với mục đích chính là bảo vệ các loài động thực vật đang đứng trước nguy cơ tuyệt chủng cận kề (imminent danger of extinction).
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 21: What is positive soil pollution?</div>
+        <ul class="options">
+            <li>a. Loss of soil components due to erosion</li>
+            <li class="correct">✓ b. Pollution due to adding undesirable substances like pesticides and fertilizers</li>
+            <li>c. Increase in soil fertility</li>
+            <li>d. Removal of soil pathogens</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Trong khoa học môi trường, ô nhiễm đất "dương" (positive soil pollution) là sự <strong>thêm vào</strong> đất những chất độc hại không mong muốn, chẳng hạn như hóa chất, thuốc trừ sâu, phân bón quá mức. (Trái ngược với ô nhiễm "âm" là sự mất đi lớp đất mặt do xói mòn).
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 22: What health effect does carbon monoxide have when inhaled?</div>
+        <ul class="options">
+            <li>a. It helps in reducing eye irritation</li>
+            <li>b. It strengthens immunity</li>
+            <li>c. It improves lung capacity</li>
+            <li class="correct">✓ d. It causes nausea and lowers oxygen-carrying capacity of the blood</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Khí CO (Carbon monoxide) vô cùng độc vì khi hít vào, nó liên kết với hemoglobin trong máu mạnh hơn oxy hàng trăm lần, làm giảm nghiêm trọng khả năng vận chuyển oxy của máu, gây buồn nôn, chóng mặt và tử vong.
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 23: The term "greenhouse effect" is associated with an increase in which gas?</div>
+        <ul class="options">
+            <li class="correct">✓ a. CO2</li>
+            <li>b. SO2</li>
+            <li>c. NO2</li>
+            <li>d. O3</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Mặc dù có nhiều loại khí nhà kính, nhưng Carbon Dioxide (CO2) là loại khí phổ biến và liên quan mật thiết nhất đến hiệu ứng nhà kính và sự nóng lên toàn cầu do hoạt động đốt nhiên liệu hóa thạch của con người.
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 24: What is the difference between primary and secondary pollutants as defined?</div>
+        <ul class="options">
+            <li class="correct">✓ a. Primary pollutants are directly emitted, while secondary pollutants form through reactions</li>
+            <li>b. Primary pollutants are harmful to plants, while secondary pollutants are harmful to animals</li>
+            <li>c. Primary pollutants are gaseous, and secondary pollutants are particulate</li>
+            <li>d. Primary pollutants are non-degradable, while secondary pollutants are biodegradable</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Chất ô nhiễm sơ cấp (Primary pollutants) là những chất thải trực tiếp ra môi trường (như khói bụi từ ống xả xe). Chất ô nhiễm thứ cấp (Secondary pollutants) không được thải ra trực tiếp, mà được hình thành khi các chất sơ cấp phản ứng hóa học với nhau trong không khí (như ozone tầng thấp hoặc mưa axit).
+        </div>
+    </div>
+
+    <div class="question-card">
+        <div class="question-title">Câu 25: What is the effect of pesticides and insecticides on soil?</div>
+        <ul class="options">
+            <li>a. They add essential nutrients</li>
+            <li>b. They increase soil fertility</li>
+            <li class="correct">✓ c. They kill soil microorganisms</li>
+            <li>d. They enhance soil structure</li>
+        </ul>
+        <div class="explanation">
+            <strong>[Giải thích]:</strong> Thuốc trừ sâu và thuốc diệt côn trùng là các hóa chất độc hại. Khi ngấm vào đất, chúng không chỉ diệt sâu bệnh mà còn giết chết luôn cả các vi sinh vật có lợi trong đất (kill soil microorganisms), làm cho đất dần bạc màu, nghèo dinh dưỡng.
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
